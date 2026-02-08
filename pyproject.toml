@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aa-vena-connector"
+version = "0.1.0"
+description = "Pull data from Vena cubes. Filter by dimension, control pagination, handle rate limits."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Manuel Lopez"},
+]
+keywords = ["vena", "fpa", "finance", "planning", "analytics", "etl", "cube"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "requests>=2.25.0",
+    "pandas>=1.3.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/manulopez-bk/aa-vena-connector"
+Repository = "https://github.com/manulopez-bk/aa-vena-connector"
+Issues = "https://github.com/manulopez-bk/aa-vena-connector/issues"
+
+[tool.setuptools.packages.find]
+include = ["aa_vena_connector*"]
